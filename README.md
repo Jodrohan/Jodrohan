@@ -20,9 +20,9 @@ Focused on how Linux systems, Python, Bash, Lua, and mathematics form the founda
 
 ## Featured Work
 
-- **[jodrohan-dotfiles](/Jodrohan/jodrohan-dotfiles)** — Low-latency CachyOS + Hyprland Wayland workstation with modular Lua configs, `keyd` remaps, and Btrfs Snapper recovery.
-- **[harvard-cs50-journey](/Jodrohan/harvard-cs50-journey)** — Structured computer science fundamentals, algorithms, and systems problem sets.
-- **[computational-mathematics](/Jodrohan/computational-mathematics)** — Mathematical computing, numerical methods, and foundational theory in Python.
+- **[jodrohan-dotfiles](https://github.com/Jodrohan/jodrohan-dotfiles)** — Low-latency CachyOS + Hyprland Wayland workstation with modular Lua configs, `keyd` remaps, and Btrfs Snapper recovery.
+- **[harvard-cs50-journey](https://github.com/Jodrohan/harvard-cs50-journey)** — Structured computer science fundamentals, algorithms, and systems problem sets.
+- **[computational-mathematics](https://github.com/Jodrohan/computational-mathematics)** — Mathematical computing, numerical methods, and foundational theory in Python.
 
 <br>
 
